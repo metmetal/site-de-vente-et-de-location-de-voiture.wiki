@@ -1,0 +1,2 @@
+
+Le site couvrira deux domaines: la location et la vente. Ainsi un client qui souhaite louer une voiture pourra renseigner la marque, les caractéristiques et la durée de location de celle-ci, le site doit lui mettre en relation avec un particulier ou un concessionnaire(qui se trouve proche de sa zone) qui peut satisfaire sa requête. Les mêmes actions devront être réaliser par le site pour une vente ou un achat de voitures.
